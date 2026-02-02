@@ -1,0 +1,12 @@
+name: Copado PR Validation
+on:
+  pull_request:
+    types: [opened, synchronize, reopened]
+    branches:
+      - 'main' # Adjust to match your promotion destination branches
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      # Add your custom build/validation steps here
